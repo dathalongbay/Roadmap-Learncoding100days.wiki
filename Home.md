@@ -87,6 +87,11 @@ javascript copy clipboard tutorial
 ### https://www.w3schools.com/howto/howto_css_flip_box.asp
 ### https://morioh.com/p/33f0fccc21cd
 ### https://morioh.com/p/2780ae693f34
+### https://webdevtrick.com/covid-19-realtime-update-table/
+https://www.youtube.com/watch?v=C22hQKE_32c  
+https://www.youtube.com/watch?v=jfYWwQrtzzY  
+https://webdevtrick.com/infinite-image-cards-scrolling/
+https://webdevtrick.com/javascript-shopping-cart/
 
 
 
