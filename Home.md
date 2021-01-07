@@ -24,5 +24,8 @@ https://www.youtube.com/watch?v=KqZGuzrY9D4
 https://www.youtube.com/watch?v=52GL_cfLBYs  
 
 
+### https://www.codeexplained.org/search/label/JavaScript
+
+
 
 
