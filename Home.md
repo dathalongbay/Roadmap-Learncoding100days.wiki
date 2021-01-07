@@ -48,7 +48,7 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 https://www.w3schools.com/jsref/tryit.asp?filename=try_dom_body_contenteditable  
 https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 ### https://www.w3schools.com/jsref/met_element_addeventlistener.asp
-
+### https://www.developphp.com/video/JavaScript/Building-a-WYSIWYG-Rich-Text-Editor-Textarea-Replacement-Part-2
 
 
 
