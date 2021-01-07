@@ -30,6 +30,7 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 ### https://www.youtube.com/watch?v=Vw7emKxlDJQ
 
 ### https://www.codeexplained.org/2018/10/create-multiple-choice-quiz-using-javascript.html
+### https://webdeasy.de/en/program-your-own-wysiwyg-editor-in-10-minutes/
 
 
 
