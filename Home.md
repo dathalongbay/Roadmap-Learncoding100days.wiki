@@ -16,6 +16,9 @@ https://codepen.io/macro6461/pen/RwWemgM
 https://webdevtrick.com/html-drag-and-drop-list/  
 https://webdevtrick.com/covid-19-realtime-update-table/  
 
+### weather app js
+https://webdesign.tutsplus.com/tutorials/build-a-simple-weather-app-with-vanilla-javascript--cms-33893  
+
 
 
 
