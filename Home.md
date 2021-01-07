@@ -37,6 +37,8 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 ### https://www.youtube.com/watch?v=Z_xN5oo_hqY
 ### https://www.youtube.com/watch?v=JxdBzejlMyY
 
+### https://medium.com/m/global-identity?redirectUrl=https%3A%2F%2Fcodeburst.io%2Fhow-to-build-your-own-wysiwyg-editor-6002fa3f5ea8
+
 
 
 
