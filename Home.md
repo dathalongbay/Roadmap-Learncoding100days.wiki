@@ -80,5 +80,7 @@ javascript copy clipboard tutorial
 ### https://inspiredwebdev.com/javascript-carousel
 ### load ảnh sản phẩm khi picker vào màu sắc vanila js
 
+### https://dev.to/macmacky/carousel-with-vanilla-javascript-1570
+
 
 
