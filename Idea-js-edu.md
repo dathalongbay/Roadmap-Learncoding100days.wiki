@@ -3,4 +3,11 @@
 ### cv builder
 ### form builder
 ### js drag drop
-### 
+### js shopping cart
+### js spa single page application
+### js calc
+### js memory
+### js carousel
+### unlimited input (todo list)
+### check all
+### move up move down
