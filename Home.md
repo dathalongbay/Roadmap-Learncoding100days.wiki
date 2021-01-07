@@ -68,3 +68,5 @@ https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 ### https://codepen.io/eddyerburgh/pen/YqvVrr
 
 ### https://web-crunch.com/posts/tags/vanilla-javascript
+
+### https://www.w3schools.com/howto/howto_js_popup_chat.asp
