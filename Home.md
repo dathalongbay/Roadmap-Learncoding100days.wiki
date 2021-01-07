@@ -41,6 +41,8 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 
 ### https://medium.com/m/global-identity?redirectUrl=https%3A%2F%2Fcodeburst.io%2Fhow-to-build-your-own-wysiwyg-editor-6002fa3f5ea8
 
+### https://code.tutsplus.com/tutorials/create-a-wysiwyg-editor-with-the-contenteditable-attribute--cms-25657
+
 
 
 
