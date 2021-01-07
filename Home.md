@@ -18,6 +18,7 @@ https://webdevtrick.com/covid-19-realtime-update-table/
 
 ### weather app js
 https://webdesign.tutsplus.com/tutorials/build-a-simple-weather-app-with-vanilla-javascript--cms-33893  
+https://www.youtube.com/watch?v=KqZGuzrY9D4  
 
 
 
