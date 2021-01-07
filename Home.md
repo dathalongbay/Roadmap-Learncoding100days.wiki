@@ -44,5 +44,11 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 ### https://code.tutsplus.com/tutorials/create-a-wysiwyg-editor-with-the-contenteditable-attribute--cms-25657
 
 
+### contenteditable
+https://www.w3schools.com/jsref/tryit.asp?filename=try_dom_body_contenteditable  
+https://www.w3schools.com/jsref/prop_html_contenteditable.asp
+
+
+
 
 
