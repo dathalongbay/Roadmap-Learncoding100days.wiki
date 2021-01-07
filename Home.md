@@ -43,7 +43,7 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 
 ### https://code.tutsplus.com/tutorials/create-a-wysiwyg-editor-with-the-contenteditable-attribute--cms-25657
 
-
+### https://www.developphp.com/video/JavaScript/Checkbox-Toggle-Tutorial-Select-Deselect-All-Elements
 ### contenteditable
 https://www.w3schools.com/jsref/tryit.asp?filename=try_dom_body_contenteditable  
 https://www.w3schools.com/jsref/prop_html_contenteditable.asp
@@ -53,3 +53,5 @@ https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 ### https://www.developphp.com/video/JavaScript/Real-Time-Text-Input-or-Textarea-Filter-Tutorial
 
 ### https://www.developphp.com/video/JavaScript/Tip-Calculator-Application-Form-Programming-Tutorial
+
+https://www.developphp.com/video/JavaScript/Form-Select-Change-Dynamic-List-Option-Elements-Tutorial
