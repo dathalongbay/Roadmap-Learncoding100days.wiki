@@ -1,4 +1,4 @@
-php background job  
+php background job   https://www.rabbitmq.com/tutorials/tutorial-two-php.html
 https://devcenter.heroku.com/articles/php-workers  
 https://stackoverflow.com/questions/7397672/how-to-run-a-sh-file-from-php  
 https://www.php.net/manual/en/function.shell-exec.php  
@@ -17,4 +17,4 @@ https://giaphiep.com/blog/chon-background-job-framework-phu-hop-voi-ban-6027
 https://kipalog.com/posts/Nghe-thuat-xu-ly-background-job  
 https://viblo.asia/p/background-job-va-queue-cho-nguoi-nong-dan-L4x5xdDg5BM  
 
-
+https://www.rabbitmq.com/tutorials/tutorial-two-php.html
