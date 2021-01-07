@@ -54,4 +54,6 @@ https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 
 ### https://www.developphp.com/video/JavaScript/Tip-Calculator-Application-Form-Programming-Tutorial
 
-https://www.developphp.com/video/JavaScript/Form-Select-Change-Dynamic-List-Option-Elements-Tutorial
+### https://www.developphp.com/video/JavaScript/Form-Select-Change-Dynamic-List-Option-Elements-Tutorial
+
+### https://www.developphp.com/video/JavaScript
