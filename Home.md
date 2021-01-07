@@ -50,5 +50,6 @@ https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 ### https://www.w3schools.com/jsref/met_element_addeventlistener.asp
 ### https://www.developphp.com/video/JavaScript/Building-a-WYSIWYG-Rich-Text-Editor-Textarea-Replacement-Part-2
 
+### https://www.developphp.com/video/JavaScript/Real-Time-Text-Input-or-Textarea-Filter-Tutorial
 
-
+### https://www.developphp.com/video/JavaScript/Tip-Calculator-Application-Form-Programming-Tutorial
