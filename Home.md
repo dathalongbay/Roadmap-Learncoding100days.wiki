@@ -76,4 +76,9 @@ javascript copy clipboard tutorial
 
 ### chatroom vanila js login=> chatroom append message tutorial
 
+### https://uigradients.com/#Ohhappiness
+### https://inspiredwebdev.com/javascript-carousel
+### load ảnh sản phẩm khi picker vào màu sắc vanila js
+
+
 
