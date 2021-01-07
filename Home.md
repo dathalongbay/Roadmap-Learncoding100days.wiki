@@ -66,3 +66,5 @@ https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 
 ### vanila js modal 
 ### https://codepen.io/eddyerburgh/pen/YqvVrr
+
+### https://web-crunch.com/posts/tags/vanilla-javascript
