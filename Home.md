@@ -70,3 +70,8 @@ https://www.w3schools.com/jsref/prop_html_contenteditable.asp
 ### https://web-crunch.com/posts/tags/vanilla-javascript
 
 ### https://www.w3schools.com/howto/howto_js_popup_chat.asp
+
+https://www.w3schools.com/howto/howto_syntax_highlight.asp   
+javascript copy clipboard tutorial  
+
+
