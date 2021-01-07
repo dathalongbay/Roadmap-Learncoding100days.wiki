@@ -81,6 +81,12 @@ javascript copy clipboard tutorial
 ### load ảnh sản phẩm khi picker vào màu sắc vanila js
 
 ### https://dev.to/macmacky/carousel-with-vanilla-javascript-1570
+### https://codepen.io/completewebco/pen/Powwxbd
+### https://dev.to/ljcdev/scroll-to-top-button-in-vanilla-js-beginners-2nc#:~:text=detect%20user%20scroll.,the%20user%20click%20on%20it.
+### https://codepen.io/syedrafeeq/pen/eCkFt
+### https://www.w3schools.com/howto/howto_css_flip_box.asp
+### https://morioh.com/p/33f0fccc21cd
+### https://morioh.com/p/2780ae693f34
 
 
 
