@@ -1,4 +1,9 @@
 Welcome to the Roadmap-Learncoding100days wiki!
+### css animation 
+https://www.w3schools.com/css/css3_animations.asp  
+https://www.w3schools.com/css/css3_animations.asp  
+https://www.w3schools.com/css/tryit.asp?filename=trycss3_animation5
+
 ### todo list javascript drag and drop
 https://codepen.io/gabrielferreira/pen/jMgaLe  
 https://www.digitalocean.com/community/tutorials/js-drag-and-drop-vanilla-js  
@@ -9,5 +14,8 @@ https://www.w3schools.com/html/html5_webworkers.asp
 https://medium.com/better-programming/create-a-sortable-list-with-draggable-items-using-javascript-9ef38f96b258  
 https://codepen.io/macro6461/pen/RwWemgM  
 https://webdevtrick.com/html-drag-and-drop-list/  
+
+
+
 
 
