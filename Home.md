@@ -20,6 +20,8 @@ https://webdevtrick.com/covid-19-realtime-update-table/
 https://webdesign.tutsplus.com/tutorials/build-a-simple-weather-app-with-vanilla-javascript--cms-33893  
 https://www.youtube.com/watch?v=KqZGuzrY9D4  
 
+### sciencefic calc app
+https://www.youtube.com/watch?v=52GL_cfLBYs  
 
 
 
