@@ -29,5 +29,8 @@ https://www.youtube.com/watch?v=52GL_cfLBYs
 ### https://www.codeexplained.org/2019/03/create-to-do-list-app-in-javascript-html-css.html
 
 
+### https://www.codeexplained.org/2018/10/create-multiple-choice-quiz-using-javascript.html
+
+
 
 
